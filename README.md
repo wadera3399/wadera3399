@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mohsin Javed 👋
 
-<!--
-**wadera3399/wadera3399** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Analyst | ETL & Data Engineering | MSc Data Science (UK)**
+📍 Lahore, Pakistan · Open to Data Analyst / Data Engineer roles in Canada 🇨🇦
 
-Here are some ideas to get you started:
+I turn raw data into reliable, decision-ready insights. I have 7+ years of experience
+building ETL pipelines, cleaning data and enforcing data quality for government programmes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech stack
+**Languages:** Python · SQL · R
+**Data & BI:** Pandas · NumPy · Tableau · Power BI · Excel · SQL Server · MySQL
+**ML & AI:** Scikit-learn · LSTM · NLP · Time series
+**Tools:** Git · Jupyter
+
+## 📂 Projects
+- **[ETL & data cleaning on Statistics Canada open data]**: coming soon
+- **[Dashboard project]**: coming soon
+- **Sentiment analysis with LSTM**: MSc dissertation
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/mohsin-javed-aaa806150) · Mohsinjaved6300@gmail.com
