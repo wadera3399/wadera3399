@@ -13,8 +13,8 @@ building ETL pipelines, cleaning data and enforcing data quality for government 
 **Tools:** Git · Jupyter
 
 ## 📂 Projects
-- **[ETL & data cleaning on Statistics Canada open data]**: coming soon
-- **[Dashboard project]**: coming soon
+- https://github.com/wadera3399/canada-cpi-etl
+- https://github.com/wadera3399/canada-inflation-dashboard
 - **Sentiment analysis with LSTM**: MSc dissertation
 
 ## 📫 Contact
