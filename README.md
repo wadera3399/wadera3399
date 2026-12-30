@@ -15,6 +15,7 @@ building ETL pipelines, cleaning data and enforcing data quality for government 
 ## 📂 Projects
 - https://github.com/wadera3399/canada-cpi-etl
 - https://github.com/wadera3399/canada-inflation-dashboard
+- https://github.com/wadera3399/telco-churn-prediction
 - **Sentiment analysis with LSTM**: MSc dissertation
 
 ## 📫 Contact
